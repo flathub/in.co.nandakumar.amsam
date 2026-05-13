@@ -1,0 +1,26 @@
+From 1091722a1c79e03b0790f2807f179cb063e159b2 Mon Sep 17 00:00:00 2001
+From: Sabri Ünal <yakushabb@gmail.com>
+Date: Wed, 13 May 2026 17:27:27 +0300
+Subject: [PATCH] Fix appdata paper cuts
+
+Signed-off-by: Sabri Ünal <yakushabb@gmail.com>
+---
+ in.co.nandakumar.amsam.metainfo.xml | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/in.co.nandakumar.amsam.metainfo.xml b/in.co.nandakumar.amsam.metainfo.xml
+index d5b0a89..e38b433 100644
+--- a/in.co.nandakumar.amsam.metainfo.xml
++++ b/in.co.nandakumar.amsam.metainfo.xml
+@@ -49,7 +49,7 @@
+   <releases>
+     <release version="0.1.250525" date="2025-05-25">
+       <url type="details">https://nandakumar.co.in/software/amsam/downloads.html#release_0_1_250525</url>
+-      <description>Initial release.</description>
++      <description><p>Initial release.</p></description>
+     </release>
+   </releases>
+ </component>
+--
+libgit2 1.7.2
+
