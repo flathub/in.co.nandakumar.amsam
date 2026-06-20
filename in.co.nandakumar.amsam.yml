@@ -18,7 +18,5 @@ modules:
       - PREFIX=/app make install
     sources:
       - type: archive
-        url: https://nandakumar.co.in/software/amsam/downloads/0.1/amsam-0.1.250525.tar.gz
-        sha256: 7d2c4706c1633bc82ad0532ecb12187356045dbcf52d9a7c3138587b433c91fa
-      - type: patch
-        path: fix-appdata.patch
+        url: https://nandakumar.co.in/software/amsam/downloads/0.1/amsam-0.1.260620.tar.gz
+        sha256: 12078ec25c3205c94979e2d6277bc6b79b26dab0555d6bcdcc52ac1efb684dda
